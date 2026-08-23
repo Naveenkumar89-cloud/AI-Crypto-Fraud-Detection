@@ -1,0 +1,12 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
+.env
+*.env
+*.log
+.DS_Store
+Thumbs.db
+data/elliptic_txs_features.csvdata/elliptic_txs_features.csv
